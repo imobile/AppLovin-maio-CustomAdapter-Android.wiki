@@ -64,15 +64,15 @@
    }
    ```
 
-## 2. SDKを初期化する
+### 2. SDKを初期化する
 
 以下のドキュメントを参考に、起動時のActivityやApplicationの`onCreate`メソッド内でSDKを初期化してください。SDK Keyにつきましては、AppLovinダッシュボードの**Account > General > Keys**にてご確認ください。
 
 https://developers.applovin.com/ja/max/android/overview/integration/#max-sdk%E3%82%92%E5%88%9D%E6%9C%9F%E5%8C%96-1
 
-## 3. 広告表示処理を実装する
+### 3. 広告表示処理を実装する
 
-以下のドキュメントを参考に、広告表示処理を実装してください。ユニットIDにつきましては、AppLovinダッシュボードの**MANAGE > Ad Units（MAX Ad Units）**にてご確認ください。
+以下のドキュメントを参考に、広告表示処理を実装してください。ユニットIDにつきましては、AppLovinダッシュボードの<strong>MANAGE > Ad Units（MAX Ad Units）</strong>にてご確認ください。
 
 - [リワード広告](https://developers.applovin.com/ja/max/android/ad-formats/rewarded-ads/)
 - [インタースティシャル広告](https://developers.applovin.com/ja/max/android/ad-formats/interstitial-ads/)
