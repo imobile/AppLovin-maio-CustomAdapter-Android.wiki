@@ -76,3 +76,15 @@ https://developers.applovin.com/ja/max/android/overview/integration/#max-sdk%E3%
 
 - [リワード広告](https://developers.applovin.com/ja/max/android/ad-formats/rewarded-ads/)
 - [インタースティシャル広告](https://developers.applovin.com/ja/max/android/ad-formats/interstitial-ads/)
+
+## maio動作確認時の注意点
+
+- カスタムネットワークでは、AppLovin MAXのMediation Debuggerの機能はご利用いただけません。
+- 動作確認はテスト用ユニットを発行し、Placement IDに以下のゾーンEIDを設定してお試しください。
+    - **リワード**
+        - **Placement ID**： `DemoPublisherZoneForAndroid`
+    - **インタースティシャル**
+        - **Placement ID**： `DemoPublisherZoneSkippableForAndroid`
+
+>[!CAUTION]
+> AppLovin MAXの管理画面で、Test DeviceのTest Modeが設定されている場合はオフにしてください。
