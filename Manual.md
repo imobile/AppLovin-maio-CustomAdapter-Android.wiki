@@ -38,6 +38,10 @@
 
 ## 実装手順
 
+>[!CAUTION]
+> Flutter、React Nativeなど、**Androidネイティブ開発環境以外**をご利用の場合は、[注意事項](https://github.com/imobile/AppLovin-maio-CustomAdapter-Android/wiki/Attention)をご確認ください。
+
+
 ### 1. カスタムアダプターを導入する
 
 > [!NOTE]
