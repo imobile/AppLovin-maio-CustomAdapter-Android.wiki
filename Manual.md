@@ -54,7 +54,7 @@
    allprojects {
        repositories {
            google()
-           jcenter()
+           mavenCentral()
            maven { url "https://imobile-maio.github.io/maven" }
        }
    }
