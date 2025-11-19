@@ -3,7 +3,7 @@
 ## 確認済みSDKバージョン
 
 - **maio SDK**： 2.0.7
-- **AppLovin MAX SDK**： 13.5.0
+- **AppLovin MAX SDK**： 13.5.1
 
 ## AppLovin MAX管理画面登録手順
 
