@@ -69,7 +69,9 @@
         implementation 'com.maio:android-applovin-mediationadapter:+@aar'
    }
    ```
-   バージョンを指定せずに記述することで、その時点でリリースされている最新のカスタムアダプター、およびmaio SDKが導入されます。
+
+>[!TIP]
+> バージョンを指定せずに記述することで、その時点でリリースされている最新のカスタムアダプター、およびmaio SDKが導入されます。
 
 ### 2. SDKを初期化する
 
