@@ -70,9 +70,6 @@
    }
    ```
 
->[!TIP]
-> バージョンを指定せずに記述することで、その時点でリリースされている最新のカスタムアダプター、およびmaio SDKが導入されます。
-
 ### 2. SDKを初期化する
 
 以下のドキュメントを参考に、起動時のActivityやApplicationの`onCreate`メソッド内でSDKを初期化してください。SDK Keyにつきましては、AppLovinダッシュボードの**Account > General > Keys**にてご確認ください。
